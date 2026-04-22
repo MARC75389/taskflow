@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: taskflow-server
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: MONGO_URI
+        value: mongodb+srv://marckouyak_db_user:gzCJHMvoWIAWpoSN@taskflow.9wnf8k8.mongodb.net/taskflow?retryWrites=true&w=majority&appName=taskflow
+      - key: PORT
+        value: 5000
+      - key: JWT_SECRET
+        value: taskflow_secret_key_2024
+      - key: GROQ_API_KEY
+        value: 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 
